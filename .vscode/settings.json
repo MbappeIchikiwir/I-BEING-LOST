@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Being-LOST.slnx"
+    "dotnet.defaultSolution": "I-BEING-LOST.slnx"
 }
