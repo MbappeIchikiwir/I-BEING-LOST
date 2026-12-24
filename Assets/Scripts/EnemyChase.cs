@@ -1,12 +1,12 @@
 using UnityEngine;
 
-public class Enemy : MonoBehaviour
+public class EnemyChase : MonoBehaviour
 {
     [Header("Stats")]
     public float moveSpeed = 2.5f; // Lebih lambat sedikit dari Player
     public float despawnDistance = 30f; // Hapus jika terlalu jauh dari Player
 
-    private Transform player;
+    public Transform player;
     private Rigidbody2D rb;
 
     void Start()
