@@ -20,8 +20,12 @@ public class Bullet : MonoBehaviour
     {
         if (collision.CompareTag("Enemy"))
         {
-            Debug.Log("Bullet hit enemy");
+            EnemyHealth enemy = collision.GetComponent<EnemyHealth>();
 
+            if (enemy != null)
+            {
+                enemy.TakeDamage(damage);
+            }
             Destroy(gameObject);
         }
     }

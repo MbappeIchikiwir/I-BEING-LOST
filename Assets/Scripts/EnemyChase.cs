@@ -6,6 +6,7 @@ public class EnemyChase : MonoBehaviour
     public float moveSpeed = 2.5f; // Lebih lambat sedikit dari Player
     public float despawnDistance = 30f; // Hapus jika terlalu jauh dari Player
 
+    [HideInInspector]
     public Transform player;
     private Rigidbody2D rb;
 

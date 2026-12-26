@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6499664357273339055}
   - component: {fileID: 4659769230120807708}
   - component: {fileID: 670992596729447860}
+  - component: {fileID: -7479988745448470000}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Enemy
@@ -183,3 +184,15 @@ MonoBehaviour:
   moveSpeed: 2.5
   despawnDistance: 30
   player: {fileID: 0}
+--- !u!114 &-7479988745448470000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1301433420262670563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90494f500233aa74fa846f909487a554, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
